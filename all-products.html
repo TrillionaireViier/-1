@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Luxury Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cart-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="shared-nav.js"></script>
+    <script src="shared-footer.js"></script>
+</head>
+<body>
+    <section class="all-products-section">
+        <div class="container">
+            <h1 class="page-title">All Products</h1>
+            <p class="page-subtitle">Explore our complete collection of luxury items</p>
+            
+            <div class="filter-bar">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="timepieces">Timepieces</button>
+                <button class="filter-btn" data-category="jewelry">Jewelry</button>
+                <button class="filter-btn" data-category="handbags">Handbags</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+                <button class="filter-btn" data-category="men">For Him</button>
+                <button class="filter-btn" data-category="women">For Her</button>
+            </div>
+
+            <div class="products-grid">
+                
+                <div class="product-card" data-category="timepieces men">
+                    <div class="product-image">
+                        <img src="images/timeless-watches.png" alt="Swiss Chronograph">
+                    </div>
+                    <div class="product-info">
+                        <h3>Swiss Chronograph</h3>
+                        <p class="product-price">$750</p>
+                        <p class="product-original-price">$2,500</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('swiss-chronograph', 'Swiss Chronograph', 750, 2500, 'images/timeless-watches.png')">Add to Cart</button>
+                        <a href="/product?id=swiss-chronograph" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="timepieces men">
+                    <div class="product-image">
+                        <img src="images/skeleton-chronograph.jpg" alt="Automatic Masterpiece">
+                    </div>
+                    <div class="product-info">
+                        <h3>Automatic Masterpiece</h3>
+                        <p class="product-price">$960</p>
+                        <p class="product-original-price">$3,200</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('automatic-masterpiece', 'Automatic Masterpiece', 960, 3200, 'images/skeleton-chronograph.jpg')">Add to Cart</button>
+                        <a href="/product?id=automatic-masterpiece" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="timepieces men">
+                    <div class="product-image">
+                        <img src="images/professional-diver-new.jpg" alt="Professional Diver">
+                    </div>
+                    <div class="product-info">
+                        <h3>Professional Diver</h3>
+                        <p class="product-price">$540</p>
+                        <p class="product-original-price">$1,800</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('professional-diver', 'Professional Diver', 540, 1800, 'images/professional-diver-new.jpg')">Add to Cart</button>
+                        <a href="/product?id=professional-diver" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="timepieces men">
+                    <div class="product-image">
+                        <img src="images/classic-dress-watch-new.jpg" alt="Classic Dress Watch">
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Dress Watch</h3>
+                        <p class="product-price">$450</p>
+                        <p class="product-original-price">$1,500</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('classic-dress-watch', 'Classic Dress Watch', 450, 1500, 'images/classic-dress-watch-new.jpg')">Add to Cart</button>
+                        <a href="/product?id=classic-dress-watch" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="timepieces men">
+                    <div class="product-image">
+                        <img src="images/skeleton-tourbillon.jpg" alt="Skeleton Movement">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skeleton Movement</h3>
+                        <p class="product-price">$6,600</p>
+                        <p class="product-original-price">$22,000</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('skeleton-movement', 'Skeleton Movement', 6600, 22000, 'images/skeleton-tourbillon.jpg')">Add to Cart</button>
+                        <a href="/product?id=skeleton-movement" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jewelry women">
+                    <div class="product-image">
+                        <img src="images/diamond-necklace-new.jpg" alt="Diamond Necklace">
+                    </div>
+                    <div class="product-info">
+                        <h3>Diamond Necklace</h3>
+                        <p class="product-price">$1,500</p>
+                        <p class="product-original-price">$5,000</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('diamond-necklace', 'Diamond Necklace', 1500, 5000, 'images/diamond-necklace-new.jpg')">Add to Cart</button>
+                        <a href="/product?id=diamond-necklace" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jewelry women">
+                    <div class="product-image">
+                        <img src="images/solitaire-ring-new.jpg" alt="Solitaire Ring">
+                    </div>
+                    <div class="product-info">
+                        <h3>Solitaire Ring</h3>
+                        <p class="product-price">$1,350</p>
+                        <p class="product-original-price">$4,500</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('solitaire-ring', 'Solitaire Ring', 1350, 4500, 'images/solitaire-ring-new.jpg')">Add to Cart</button>
+                        <a href="/product?id=solitaire-ring" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jewelry women">
+                    <div class="product-image">
+                        <img src="images/gold-bracelet-new.jpg" alt="Gold Bracelet">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gold Bracelet</h3>
+                        <p class="product-price">$360</p>
+                        <p class="product-original-price">$1,200</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('gold-bracelet', 'Gold Bracelet', 360, 1200, 'images/gold-bracelet-new.jpg')">Add to Cart</button>
+                        <a href="/product?id=gold-bracelet" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jewelry women">
+                    <div class="product-image">
+                        <img src="images/pearl-earrings-new.jpg" alt="Pearl Earrings">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pearl Earrings</h3>
+                        <p class="product-price">$600</p>
+                        <p class="product-original-price">$2,000</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('pearl-earrings', 'Pearl Earrings', 600, 2000, 'images/pearl-earrings-new.jpg')">Add to Cart</button>
+                        <a href="/product?id=pearl-earrings" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jewelry women">
+                    <div class="product-image">
+                        <img src="images/emerald-pendant-new.jpg" alt="Emerald Pendant">
+                    </div>
+                    <div class="product-info">
+                        <h3>Emerald Pendant</h3>
+                        <p class="product-price">$1,050</p>
+                        <p class="product-original-price">$3,500</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('emerald-pendant', 'Emerald Pendant', 1050, 3500, 'images/emerald-pendant-new.jpg')">Add to Cart</button>
+                        <a href="/product?id=emerald-pendant" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jewelry women">
+                    <div class="product-image">
+                        <img src="images/sapphire-brooch-new.jpg" alt="Sapphire Brooch">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sapphire Brooch</h3>
+                        <p class="product-price">$840</p>
+                        <p class="product-original-price">$2,800</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('sapphire-brooch', 'Sapphire Brooch', 840, 2800, 'images/sapphire-brooch-new.jpg')">Add to Cart</button>
+                        <a href="/product?id=sapphire-brooch" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jewelry women">
+                    <div class="product-image">
+                        <img src="images/jewelry-womens.jpg" alt="Gold Chain Bracelet">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gold Chain Bracelet</h3>
+                        <p class="product-price">$720</p>
+                        <p class="product-original-price">$2,400</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('gold-chain-bracelet', 'Gold Chain Bracelet', 720, 2400, 'images/jewelry-womens.jpg')">Add to Cart</button>
+                        <a href="/product?id=gold-chain-bracelet" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories men">
+                    <div class="product-image">
+                        <img src="images/luxury-accessories.png" alt="Leather Belt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Leather Belt</h3>
+                        <p class="product-price">$120</p>
+                        <p class="product-original-price">$400</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('leather-belt', 'Leather Belt', 120, 400, 'images/luxury-accessories.png')">Add to Cart</button>
+                        <a href="/product?id=leather-belt" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="handbags women">
+                    <div class="product-image">
+                        <img src="images/luxury-handbags-hero.png" alt="Luxury Tote Bag">
+                    </div>
+                    <div class="product-info">
+                        <h3>Luxury Tote Bag</h3>
+                        <p class="product-price">$750</p>
+                        <p class="product-original-price">$2,500</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('luxury-tote', 'Luxury Tote Bag', 750, 2500, 'images/luxury-handbags-hero.png')">Add to Cart</button>
+                        <a href="/product?id=luxury-tote" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories women">
+                    <div class="product-image">
+                        <img src="images/luxury-bags.png" alt="Evening Clutch">
+                    </div>
+                    <div class="product-info">
+                        <h3>Evening Clutch</h3>
+                        <p class="product-price">$360</p>
+                        <p class="product-original-price">$1,200</p>
+                        <button class="product-btn add-to-cart-quick" onclick="addToCartQuick('evening-clutch', 'Evening Clutch', 360, 1200, 'images/luxury-bags.png')">Add to Cart</button>
+                        <a href="/product?id=evening-clutch" class="product-btn product-btn-secondary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+    <script>
+        function addToCartQuick(productId, name, price, originalPrice, image) {
+            const product = {
+                id: productId,
+                name: name,
+                price: price,
+                originalPrice: originalPrice,
+                image: image,
+                size: 'Standard',
+                quantity: 1
+            };
+            cart.addItem(product);
+        }
+
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const category = btn.dataset.category;
+
+                productCards.forEach(card => {
+                    if (category === 'all') {
+                        card.style.display = 'block';
+                    } else {
+                        if (card.dataset.category.includes(category)) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

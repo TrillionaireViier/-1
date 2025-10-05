@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to the Club - Luxury Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cart-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="shared-nav.js"></script>
+    <script src="shared-footer.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <!-- Navigation is now loaded via shared-nav.js -->
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Where Luxury <span class="club-text">Meets Exclusivity</span></h1>
+            <p>Experience unparalleled access to the world's most coveted luxury collections. Join an elite community where exceptional taste meets extraordinary value.</p>
+            
+            <div class="hero-ctas">
+                <button class="cta-button primary" onclick="scrollToInvitation()">Join the Club</button>
+                <a href="all-products" class="cta-button secondary">Explore Collections</a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>Expert Curation</h3>
+                    <p>Handpicked luxury items</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Global Network</h3>
+                    <p>Worldwide exclusive access</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Premium Service</h3>
+                    <p>Personalized experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Exclusive Deals</h3>
+                    <p>Members-only pricing</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/luxury-handbags-hero.png" alt="Luxury Handbags Collection">
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="featured-collections" id="collections">
+        <div class="container">
+            <h2>Featured Collections</h2>
+            <div class="collections-grid">
+                <div class="collection-item">
+                    <!-- Updated link to collections folder -->
+                    <img src="images/jewelry-watches.png" alt="Jewelry & Watches">
+                    <div class="collection-content">
+                        <h3>Jewelry & Watches</h3>
+                        <p>Timeless pieces and exquisite timepieces</p>
+                        <a href="collections/jewelry" class="view-collection">View Collection</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <!-- Updated link to collections folder -->
+                    <img src="images/clothing-collection.jpeg" alt="Clothing">
+                    <div class="collection-content">
+                        <h3>Clothing</h3>
+                        <p>Designer apparel and haute couture</p>
+                        <a href="collections/clothing" class="view-collection">View Collection</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <!-- Updated link to collections folder -->
+                    <img src="images/luxury-accessories.png" alt="Accessories">
+                    <div class="collection-content">
+                        <h3>Accessories</h3>
+                        <p>Premium handbags, belts, and essentials</p>
+                        <a href="collections/accessories" class="view-collection">View Collection</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <!-- Updated link to collections folder -->
+                    <img src="images/home-decor.png" alt="Home Décor">
+                    <div class="collection-content">
+                        <h3>Home Décor</h3>
+                        <p>Elegant furnishings and curated pieces</p>
+                        <a href="collections/home-decor" class="view-collection">View Collection</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <!-- Updated link to collections folder -->
+                    <img src="images/gifts-collection.jpeg" alt="Gifts">
+                    <div class="collection-content">
+                        <h3>Gifts</h3>
+                        <p>Curated luxury gifts for every occasion</p>
+                        <a href="collections/gifts" class="view-collection">View Collection</a>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <!-- Updated link to collections folder -->
+                    <img src="images/timeless-watches.png" alt="Limited Drops">
+                    <div class="collection-content">
+                        <h3>Limited Drops</h3>
+                        <p>Exclusive releases and rare finds</p>
+                        <a href="collections/limited-drops" class="view-collection">View Collection</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Updated View All Products button to link to all-products.html -->
+            <div class="view-all-container">
+                <a href="all-products" class="view-all-products-btn">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Stats -->
+    <section class="luxury-stats">
+        <div class="container">
+            <h2>Luxury without the markup</h2>
+            <p>Direct sourcing and relationships with luxury brands allow us to offer authentic pieces at exceptional value</p>
+            <div class="stats-grid">
+                <div class="stat">
+                    <h3>50%</h3>
+                    <p>Average savings on luxury items</p>
+                </div>
+                <div class="stat">
+                    <h3>7+</h3>
+                    <p>Years of luxury expertise</p>
+                </div>
+                <div class="stat">
+                    <h3>100%</h3>
+                    <p>Authenticity guaranteed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Craftsmanship -->
+    <section class="craftsmanship">
+        <div class="container">
+            <h2>Unrivaled Craftsmanship</h2>
+            <p>Every piece in our collection represents the pinnacle of luxury craftsmanship</p>
+            <div class="craftsmanship-grid">
+                <div class="craft-item">
+                    <div class="craft-icon">🏆</div>
+                    <h3>Expert Craftsmanship</h3>
+                    <p>Master artisans with decades of experience</p>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon">💎</div>
+                    <h3>Quality Control</h3>
+                    <p>Rigorous authentication and quality standards</p>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon">🎯</div>
+                    <h3>Precise Sourcing</h3>
+                    <p>Direct relationships with luxury manufacturers</p>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon">🌟</div>
+                    <h3>Worldwide Standards</h3>
+                    <p>International luxury certification standards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Member Stats -->
+    <section class="member-stats">
+        <div class="container">
+            <div class="stats-content">
+                <div class="stats-left">
+                    <h2>We are proud. We are the finest.</h2>
+                    <h3>Who appreciate true craftsmanship</h3>
+                </div>
+                <div class="stats-right">
+                    <div class="member-stat">
+                        <h3>10k+</h3>
+                        <p>Satisfied members worldwide</p>
+                    </div>
+                    <div class="member-stat">
+                        <h3>5yr</h3>
+                        <p>Average membership duration</p>
+                    </div>
+                    <div class="member-stat">
+                        <h3>99%</h3>
+                        <p>Member satisfaction rate</p>
+                    </div>
+                    <div class="member-stat">
+                        <h3>7+</h3>
+                        <p>Countries served globally</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Earn with Kuraj -->
+    <section class="earn-section" id="earn">
+        <div class="container">
+            <h2>Earn with Kuraj</h2>
+            <p>Join our exclusive referral program</p>
+            <div class="earn-grid">
+                <div class="earn-item">
+                    <div class="earn-icon">💰</div>
+                    <h3>Get Paid with Style</h3>
+                    <p>Earn commissions on referrals</p>
+                </div>
+                <div class="earn-item">
+                    <div class="earn-icon">👥</div>
+                    <h3>Expand your Circle</h3>
+                    <p>Build your luxury network</p>
+                </div>
+                <div class="earn-item">
+                    <div class="earn-icon">🎁</div>
+                    <h3>Exclusive Rewards</h3>
+                    <p>Special bonuses for top referrers</p>
+                </div>
+            </div>
+            <button class="cta-button" onclick="scrollToInvitation()">Join Now</button>
+        </div>
+    </section>
+
+    <!-- VIP Section -->
+    <section class="vip-section" id="vip">
+        <div class="container">
+            <!-- Changed back to "Become VIP" -->
+            <h2>Become VIP</h2>
+            <p>Unlock the ultimate luxury experience with our VIP membership</p>
+            <div class="vip-benefits">
+                <div class="vip-benefit">
+                    <div class="vip-icon">👑</div>
+                    <h3>Priority Access</h3>
+                    <p>First access to new collections and limited releases</p>
+                </div>
+                <div class="vip-benefit">
+                    <div class="vip-icon">🎯</div>
+                    <h3>Personal Concierge</h3>
+                    <p>Dedicated luxury consultant for personalized service</p>
+                </div>
+                <div class="vip-benefit">
+                    <div class="vip-icon">💎</div>
+                    <h3>Exclusive Events</h3>
+                    <p>Invitation-only luxury events and private showings</p>
+                </div>
+            </div>
+            <!-- Added scroll functionality to Become VIP button -->
+            <button class="vip-button" onclick="scrollToInvitation()">Become VIP</button>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Members Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"The quality and authenticity of every piece is unmatched. True luxury at its finest."</p>
+                    <div class="testimonial-author">
+                        <strong>Sarah M.</strong>
+                        <span>VIP Member</span>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"Exceptional service and exclusive access to pieces you won't find anywhere else."</p>
+                    <div class="testimonial-author">
+                        <strong>Michael R.</strong>
+                        <span>Premium Member</span>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"The personal concierge service makes every purchase feel special and tailored."</p>
+                    <div class="testimonial-author">
+                        <strong>Elena K.</strong>
+                        <span>VIP Member</span>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"Incredible value for authentic luxury pieces. The membership pays for itself."</p>
+                    <div class="testimonial-author">
+                        <strong>David L.</strong>
+                        <span>Gold Member</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Request Invitation -->
+    <section class="invitation-section" id="contact">
+        <div class="container">
+            <h2>Request an Invitation</h2>
+            <p class="invitation-subtitle">Join our exclusive community and unlock luxury benefits</p>
+            <form class="invitation-form" id="invitationForm">
+                <div class="form-row">
+                    <input type="text" name="firstName" placeholder="First Name" required>
+                    <input type="text" name="lastName" placeholder="Last Name" required>
+                </div>
+                <div class="form-row">
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                </div>
+                <!-- Made promo code optional and added referral code field -->
+                <div class="form-group">
+                    <label for="promoCode">Promo Code (Optional)</label>
+                    <input type="text" id="promoCode" name="promoCode" placeholder="Enter your promo code">
+                    <small class="form-hint">Have a promo code? Enter it here for exclusive benefits</small>
+                </div>
+                <div class="form-group">
+                    <label for="referralCode">Referral Code (Optional)</label>
+                    <input type="text" id="referralCode" name="referralCode" placeholder="Enter referral code">
+                    <small class="form-hint">Referred by a member? Enter their code here</small>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label newsletter-checkbox">
+                        <input type="checkbox" name="newsletter" value="yes" checked>
+                        <span>Yes, I want to receive exclusive offers, luxury insights, and early access to new collections</span>
+                    </label>
+                </div>
+                <button type="submit" class="submit-button">Request Invitation</button>
+                <p class="form-privacy">By submitting this form, you agree to our Privacy Policy and Terms of Service</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer is now loaded via shared-footer.js -->
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+    <script>
+        function scrollToInvitation() {
+            document.getElementById('contact').scrollIntoView({ 
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    </script>
+</body>
+</html>

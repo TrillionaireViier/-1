@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | Kuraj Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cart-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Added shared navigation and footer scripts -->
+    <script src="shared-nav.js"></script>
+    <script src="shared-footer.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <!-- Navigation is now loaded via shared-nav.js -->
+
+    <!-- Cart Overlay -->
+    <!-- Cart is now loaded via shared-nav.js -->
+
+    <section class="product-details">
+        <div class="container">
+            <div class="product-layout">
+                <!-- Product Images -->
+                <div class="product-images">
+                    <div class="main-image">
+                        <img id="mainProductImage" src="/placeholder.svg?height=600&width=600" alt="Product">
+                    </div>
+                    <div class="thumbnail-images">
+                        <!-- Thumbnails will be dynamically loaded -->
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info">
+                    <div class="product-breadcrumb">
+                        <a href="/">Home</a> / <a href="/for-him">Shop</a> / <span id="productCategory">Product</span>
+                    </div>
+                    
+                    <h1 id="productName">Product Name</h1>
+                    
+                    <div class="product-rating">
+                        <div class="stars">★★★★★</div>
+                        <span class="rating-count">(0 reviews)</span>
+                    </div>
+
+                    <div class="product-pricing">
+                        <div class="price-comparison-large">
+                            <div class="price-row">
+                                <span class="label">Luxury Brand Price:</span>
+                                <span class="original-price-large" id="originalPrice">$0</span>
+                            </div>
+                            <div class="price-row">
+                                <span class="label">Our Price:</span>
+                                <span class="our-price-large" id="ourPrice">$0</span>
+                            </div>
+                            <div class="savings-badge" id="savingsBadge">You Save $0 (0%)</div>
+                        </div>
+                    </div>
+
+                    <div class="product-description">
+                        <h3>Description</h3>
+                        <p id="productDescription">
+                            Product description will be loaded here.
+                        </p>
+                    </div>
+
+                    <div class="product-features">
+                        <h3>Key Features</h3>
+                        <ul id="productFeatures">
+                            <!-- Features will be dynamically loaded -->
+                        </ul>
+                    </div>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Size:</label>
+                            <div class="size-options">
+                                <!-- Sizes will be dynamically loaded -->
+                            </div>
+                        </div>
+                        
+                        <div class="option-group">
+                            <label>Quantity:</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn" onclick="decreaseQty()">-</button>
+                                <input type="number" id="quantity" value="1" min="1" max="10">
+                                <button class="qty-btn" onclick="increaseQty()">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        <button class="buy-now-btn" onclick="buyNow()">Buy Now</button>
+                    </div>
+
+                    <div class="product-guarantees">
+                        <div class="guarantee-item">
+                            <span class="guarantee-icon">✓</span>
+                            <span>Authenticity Guaranteed</span>
+                        </div>
+                        <div class="guarantee-item">
+                            <span class="guarantee-icon">→</span>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="guarantee-item">
+                            <span class="guarantee-icon">↩</span>
+                            <span>30-Day Returns</span>
+                        </div>
+                        <div class="guarantee-item">
+                            <span class="guarantee-icon">◆</span>
+                            <span>Secure Payment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="value-proposition-product">
+        <div class="container">
+            <div class="value-content-centered">
+                <h2>Stop paying for the name.</h2>
+                <p class="value-subline">Same luxury. Up to 90% less.</p>
+                
+                <div class="value-badges-horizontal">
+                    <div class="value-badge-compact">
+                        <div class="badge-icon-large">✓</div>
+                        <h4>100% Materials & Craft</h4>
+                        <p>Authentic luxury materials and expert craftsmanship</p>
+                    </div>
+                    <div class="value-badge-compact">
+                        <div class="badge-icon-large">0%</div>
+                        <h4>Brand Markup</h4>
+                        <p>Direct sourcing eliminates brand premium costs</p>
+                    </div>
+                    <div class="value-badge-compact">
+                        <div class="badge-icon-large">≡</div>
+                        <h4>Indistinguishable Finish</h4>
+                        <p>Same quality standards as luxury brands</p>
+                    </div>
+                </div>
+                
+                <!-- Removed "Compare & Save" button -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2>You'd Also Be Interested In These Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="images/classic-dress-watch-new.jpg" alt="Classic Dress Watch">
+                    <h3>Classic Dress Watch</h3>
+                    <div class="price-row-small">
+                        <span class="original-price">$15,000</span>
+                        <span class="our-price">$7,500</span>
+                    </div>
+                    <a href="/product?id=classic-dress-watch" class="view-product-btn">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="images/gold-bracelet-new.jpg" alt="Gold Bracelet">
+                    <h3>Gold Bracelet</h3>
+                    <div class="price-row-small">
+                        <span class="original-price">$16,400</span>
+                        <span class="our-price">$8,200</span>
+                    </div>
+                    <a href="/product?id=gold-bracelet" class="view-product-btn">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="images/pearl-earrings-new.jpg" alt="Pearl Earrings">
+                    <h3>Pearl Earrings</h3>
+                    <div class="price-row-small">
+                        <span class="original-price">$11,000</span>
+                        <span class="our-price">$5,500</span>
+                    </div>
+                    <a href="/product?id=pearl-earrings" class="view-product-btn">View Details</a>
+                </div>
+                <div class="product-card">
+                    <img src="images/professional-diver-new.jpg" alt="Professional Diver">
+                    <h3>Professional Diver</h3>
+                    <div class="price-row-small">
+                        <span class="original-price">$19,600</span>
+                        <span class="our-price">$9,800</span>
+                    </div>
+                    <a href="/product?id=professional-diver" class="view-product-btn">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer is now loaded via shared-footer.js -->
+
+    <script src="products-data.js"></script>
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>

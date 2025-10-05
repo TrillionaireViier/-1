@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Him - Luxury Men's Collection | Kuraj Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Added cart styles -->
+    <link rel="stylesheet" href="cart-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Added shared navigation and footer scripts -->
+    <script src="shared-nav.js"></script>
+    <script src="shared-footer.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <!-- Navigation is now loaded via shared-nav.js -->
+
+    <!-- Hero Section -->
+    <section class="collections-hero">
+        <div class="hero-content">
+            <h1>For <span class="club-text">Him</span></h1>
+            <p>Discover our exclusive men's collection featuring sophisticated timepieces, premium accessories, and luxury essentials crafted for the modern gentleman.</p>
+        </div>
+        <div class="hero-image">
+            <img src="images/mens-hero.jpg" alt="Luxury men's collection">
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="value-proposition">
+        <div class="container">
+            <div class="value-content">
+                <h2>Stop paying for the name.</h2>
+                <p class="value-subline">Same luxury. Up to 90% less.</p>
+                
+                <div class="value-badges">
+                    <div class="value-badge">
+                        <div class="badge-icon">✓</div>
+                        <h3>100% Materials & Craft</h3>
+                        <p>Authentic luxury materials and expert craftsmanship</p>
+                    </div>
+                    <div class="value-badge">
+                        <div class="badge-icon">0%</div>
+                        <h3>Brand Markup</h3>
+                        <p>Direct sourcing eliminates brand premium costs</p>
+                    </div>
+                    <div class="value-badge">
+                        <div class="badge-icon">≡</div>
+                        <h3>Indistinguishable Finish</h3>
+                        <p>Same quality standards as luxury brands</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Men's Collections Grid -->
+    <section class="collections-grid-section">
+        <div class="container">
+            <h2>Men's Collections</h2>
+            <div class="collections-grid">
+                <!-- Added new luxury watch products -->
+                <div class="collection-item">
+                    <img src="images/professional-diver.jpg" alt="Professional Diver Watch">
+                    <div class="collection-content">
+                        <h3>Professional Diver</h3>
+                        <p>Stainless steel dive watch with ceramic bezel</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Professional Diver Watch', 8500, 'images/professional-diver.jpg')">Buy - $8,500</button>
+                            <a href="/product?id=professional-diver" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/swiss-chronograph.jpg" alt="Swiss Chronograph">
+                    <div class="collection-content">
+                        <h3>Swiss Chronograph</h3>
+                        <p>Rose gold chronograph with leather strap</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Swiss Chronograph', 12500, 'images/swiss-chronograph.jpg')">Buy - $12,500</button>
+                            <a href="/product?id=swiss-chronograph" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/classic-dress-watch.jpg" alt="Classic Dress Watch">
+                    <div class="collection-content">
+                        <h3>Classic Dress Watch</h3>
+                        <p>Rose gold dress watch with leather strap</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Classic Dress Watch', 6800, 'images/classic-dress-watch.jpg')">Buy - $6,800</button>
+                            <a href="/product?id=classic-dress-watch" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/automatic-masterpiece.jpg" alt="Automatic Masterpiece">
+                    <div class="collection-content">
+                        <h3>Automatic Masterpiece</h3>
+                        <p>Rose gold skeleton watch with visible movement</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Automatic Masterpiece', 15900, 'images/automatic-masterpiece.jpg')">Buy - $15,900</button>
+                            <a href="/product?id=automatic-masterpiece" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/jewelry-mens.jpg" alt="Men's Jewelry & Watches">
+                    <div class="collection-content">
+                        <h3>Jewelry & Watches</h3>
+                        <p>Timeless pieces and exquisite timepieces</p>
+                        <a href="/collections/jewelry" class="view-collection">View Collection</a>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/bags-mens.jpg" alt="Men's Accessories">
+                    <div class="collection-content">
+                        <h3>Accessories</h3>
+                        <p>Premium handbags, belts, and essentials</p>
+                        <a href="/products/product-leather-wallet" class="view-collection">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2>Why Gentlemen Choose Kuraj</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">◆</div>
+                    <h3>Curated Selection</h3>
+                    <p>Every piece is handpicked by our luxury experts for quality and style.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">■</div>
+                    <h3>Authenticity Guaranteed</h3>
+                    <p>100% authentic luxury items with certificates of authenticity.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">▲</div>
+                    <h3>White Glove Service</h3>
+                    <p>Premium packaging and expedited delivery for all orders.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">●</div>
+                    <h3>Lifetime Support</h3>
+                    <p>Ongoing care and maintenance support for your luxury pieces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Elevate Your Style?</h2>
+            <p>Join thousands of discerning gentlemen who've discovered luxury without the markup.</p>
+            <div class="cta-buttons">
+                <!-- Made buttons functional with proper links -->
+                <a href="/all-products" class="cta-button primary">Browse Collections</a>
+                <a href="/#contact" class="cta-button secondary">Request Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer is now loaded via shared-footer.js -->
+
+    <!-- Added cart and script functionality -->
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

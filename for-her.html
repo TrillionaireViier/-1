@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Her - Luxury Women's Collection | Kuraj Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Added cart styles -->
+    <link rel="stylesheet" href="cart-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Added shared navigation and footer scripts -->
+    <script src="shared-nav.js"></script>
+    <script src="shared-footer.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <!-- Navigation is now loaded via shared-nav.js -->
+
+    <!-- Hero Section -->
+    <section class="collections-hero">
+        <div class="hero-content">
+            <h1>For <span class="club-text">Her</span></h1>
+            <p>Explore our exquisite women's collection featuring elegant jewelry, designer handbags, and luxury accessories crafted for the sophisticated woman.</p>
+        </div>
+        <div class="hero-image">
+            <img src="images/womens-hero.jpg" alt="Luxury women's collection">
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="value-proposition">
+        <div class="container">
+            <div class="value-content">
+                <h2>Stop paying for the name.</h2>
+                <p class="value-subline">Same luxury. Up to 90% less.</p>
+                
+                <div class="value-badges">
+                    <div class="value-badge">
+                        <div class="badge-icon">✓</div>
+                        <h3>100% Materials & Craft</h3>
+                        <p>Authentic luxury materials and expert craftsmanship</p>
+                    </div>
+                    <div class="value-badge">
+                        <div class="badge-icon">0%</div>
+                        <h3>Brand Markup</h3>
+                        <p>Direct sourcing eliminates brand premium costs</p>
+                    </div>
+                    <div class="value-badge">
+                        <div class="badge-icon">≡</div>
+                        <h3>Indistinguishable Finish</h3>
+                        <p>Same quality standards as luxury brands</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Women's Collections Grid -->
+    <section class="collections-grid-section">
+        <div class="container">
+            <h2>Women's Collections</h2>
+            <div class="collections-grid">
+                <!-- Added new luxury jewelry products -->
+                <div class="collection-item">
+                    <img src="images/pearl-earrings.jpg" alt="Pearl Drop Earrings">
+                    <div class="collection-content">
+                        <h3>Pearl Drop Earrings</h3>
+                        <p>White gold earrings with diamond and pearl accents</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Pearl Drop Earrings', 3200, 'images/pearl-earrings.jpg')">Buy - $3,200</button>
+                            <a href="/product?id=pearl-earrings" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/emerald-pendant.jpg" alt="Emerald Pendant">
+                    <div class="collection-content">
+                        <h3>Emerald Pendant</h3>
+                        <p>Rose gold necklace with natural emerald stone</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Emerald Pendant', 4500, 'images/emerald-pendant.jpg')">Buy - $4,500</button>
+                            <a href="/product?id=emerald-pendant" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/solitaire-ring.jpg" alt="Diamond Solitaire Ring">
+                    <div class="collection-content">
+                        <h3>Diamond Solitaire Ring</h3>
+                        <p>Platinum engagement ring with brilliant cut diamond</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Diamond Solitaire Ring', 8900, 'images/solitaire-ring.jpg')">Buy - $8,900</button>
+                            <a href="/product?id=solitaire-ring" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/gold-bracelet.jpg" alt="Gold Chain Bracelet">
+                    <div class="collection-content">
+                        <h3>Gold Chain Bracelet</h3>
+                        <p>18K rose gold bracelet with signature clasp</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Gold Chain Bracelet', 2800, 'images/gold-bracelet.jpg')">Buy - $2,800</button>
+                            <a href="/product?id=gold-bracelet" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/diamond-necklace.jpg" alt="Diamond Necklace">
+                    <div class="collection-content">
+                        <h3>Diamond Necklace</h3>
+                        <p>Platinum necklace with graduated diamonds</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Diamond Necklace', 12500, 'images/diamond-necklace.jpg')">Buy - $12,500</button>
+                            <a href="/product?id=diamond-necklace" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="collection-item">
+                    <img src="images/sapphire-brooch.jpg" alt="Sapphire Brooch">
+                    <div class="collection-content">
+                        <h3>Sapphire Brooch</h3>
+                        <p>Rose gold brooch with blue sapphires and diamonds</p>
+                        <div style="display: flex; gap: 10px; flex-direction: column;">
+                            <button class="view-collection" onclick="addToCart('Sapphire Brooch', 5600, 'images/sapphire-brooch.jpg')">Buy - $5,600</button>
+                            <a href="/product?id=sapphire-brooch" class="view-collection" style="text-align: center; text-decoration: none;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2>Why Women Choose Kuraj</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">◆</div>
+                    <h3>Exclusive Designs</h3>
+                    <p>Access to limited edition pieces and exclusive colorways not available elsewhere.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">★</div>
+                    <h3>Personal Styling</h3>
+                    <p>Complimentary styling consultations with our luxury fashion experts.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">■</div>
+                    <h3>Luxury Packaging</h3>
+                    <p>Every purchase arrives in our signature luxury packaging with care instructions.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">↻</div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy with complimentary return shipping and handling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Discover Your Perfect Luxury Piece</h2>
+            <p>Join sophisticated women worldwide who've embraced luxury without compromise.</p>
+            <div class="cta-buttons">
+                <!-- Fixed CTA button links -->
+                <a href="/all-products" class="cta-button primary">Explore Collections</a>
+                <a href="/#contact" class="cta-button secondary">Book Styling Session</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer is now loaded via shared-footer.js -->
+
+    <!-- Added cart and script functionality -->
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

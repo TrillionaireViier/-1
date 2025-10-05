@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Kuraj Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cart-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="shared-nav.js"></script>
+    <script src="shared-footer.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <!-- Navigation is now loaded via shared-nav.js -->
+
+    <!-- Cart Overlay -->
+    <!-- Cart is now loaded via shared-nav.js -->
+
+    <section class="legal-hero">
+        <div class="container">
+            <h1>Contact <span class="club-text">Us</span></h1>
+            <p>We're here to help with any questions about our luxury collections, membership, or services.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="legal-content">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Our luxury concierge team is available to assist you with personalized service.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">📧</div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:concierge@kurajfashion.com">concierge@kurajfashion.com</a></p>
+                            <small>Response within 24 hours</small>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">📞</div>
+                            <h3>Phone</h3>
+                            <p><a href="tel:+1-800-KURAJ-VIP">+1 (800) KURAJ-VIP</a></p>
+                            <small>Mon-Fri: 9AM-8PM EST</small>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">💬</div>
+                            <h3>Live Chat</h3>
+                            <p>Available on our website</p>
+                            <small>Mon-Fri: 9AM-8PM EST</small>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">📍</div>
+                            <h3>Headquarters</h3>
+                            <p>123 Luxury Avenue<br>New York, NY 10001</p>
+                            <small>By appointment only</small>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-departments">
+                        <h3>Department Directory</h3>
+                        <ul>
+                            <li><strong>VIP Membership:</strong> <a href="mailto:vip@kurajfashion.com">vip@kurajfashion.com</a></li>
+                            <li><strong>Order Support:</strong> <a href="mailto:orders@kurajfashion.com">orders@kurajfashion.com</a></li>
+                            <li><strong>Authentication:</strong> <a href="mailto:authentication@kurajfashion.com">authentication@kurajfashion.com</a></li>
+                            <li><strong>Returns:</strong> <a href="mailto:returns@kurajfashion.com">returns@kurajfashion.com</a></li>
+                            <li><strong>Press Inquiries:</strong> <a href="mailto:press@kurajfashion.com">press@kurajfashion.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="contact-form-section">
+                    <h2>Send Us a Message</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="membership">Membership Inquiry</option>
+                                <option value="order">Order Support</option>
+                                <option value="product">Product Question</option>
+                                <option value="authentication">Authentication</option>
+                                <option value="returns">Returns & Exchanges</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer is now loaded via shared-footer.js -->
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const formObject = {
+                firstName: formData.get('firstName'),
+                lastName: formData.get('lastName'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                subject: formData.get('subject'),
+                message: formData.get('message')
+            };
+            
+            alert('Thank you for contacting us! We will respond within 24 hours.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
